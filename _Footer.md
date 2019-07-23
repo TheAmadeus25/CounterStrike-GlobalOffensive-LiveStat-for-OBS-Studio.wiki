@@ -6,4 +6,4 @@
 
 ❗ **Du wirst davon kein VAC-Ban erhalten, da dies eine [Offizieler Schnittstelle von Valve](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration) ist, welches du vermutlich bereits nutzt, falls du eine Gamer Maus oder Tastatur mit Lichteffekten besitzt! Logitech Gaming-Software, Razer Chroma, SteelSeries Engine 3, und viele weitere nutzen nämlich exakt die gleiche Schnittstelle für CS:GO wie ich!**
 
-⚠ **Dennoch den Hinweis, das nutzen geht auf eigene Gefahr! Falls du bestraft/gebannt wirst, dann ist es nicht meine Schuld und werde auch für deinen Account nicht zahlen!**
+⚠ **Dennoch der Hinweis, das nutzen geht auf eigene Gefahr! Falls du bestraft/gebannt wirst, dann ist es nicht meine Schuld und werde auch für deinen Account nicht zahlen!**
