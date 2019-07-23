@@ -14,6 +14,7 @@
 ### **Los legen (Deutsch)**
 - **Installation (Windows)**
   - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js-(Deutsch))**
+  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration-(Deutsch))**
 - **Konfiguration**
   - **[Skript](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Skript)**
   - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio-(Deutsch))**
