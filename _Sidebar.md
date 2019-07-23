@@ -4,4 +4,16 @@
 ***
 ### **Get Started (English)**
 - **Installation (Windows)**
-  - **[Node.js]()**
+  - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js)**
+- **Configuration**
+  - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
+  - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio)**
+- **Troubleshooting**
+***
+### **Los legen (Deutsch)**
+- **Installation (Windows)**
+  - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js-(Deutsch))**
+- **Konfiguration**
+  - **[Skript](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Skript)**
+  - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio-(Deutsch))**
+- **Fehlerbehebung**
