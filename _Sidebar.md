@@ -5,6 +5,7 @@
 ### **Get Started (English)**
 - **Installation (Windows)**
   - **[Node.js](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Node.js)**
+  - **[Gamestate Integration](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Gamestate-Integration)**
 - **Configuration**
   - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
   - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio)**
