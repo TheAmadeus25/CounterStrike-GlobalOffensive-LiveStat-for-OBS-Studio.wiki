@@ -1,10 +1,4 @@
-Willkomen zur LaColorduino Wiki!
-
-
-**❗ Bevor du startest, lies bitte dir den Wiki durch! Zurzeit benötigt man dafür zwei verschiedene Version des Arduino IDE!**
-
-**❗❗ Ich aktualisiere das Wiki hier in kürze. Dazu kommt dann ein Tutorial wie man die Sourcecodes installiert ❗❗**
-
+Willkommen zum Counter Strike: Global Offensive Livestat für OBS-Studio Wiki!
 
 ***
 
