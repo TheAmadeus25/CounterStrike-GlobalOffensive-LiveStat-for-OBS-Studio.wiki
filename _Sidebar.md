@@ -9,6 +9,7 @@
 - **Configuration**
   - **[Script](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Script)**
   - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio)**
+  - **[Customize](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Customize)**
 - **Troubleshooting**
 ***
 ### **Los legen (Deutsch)**
@@ -18,4 +19,5 @@
 - **Konfiguration**
   - **[Skript](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Skript)**
   - **[OBS-Studio](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/OBS-Studio-(Deutsch))**
+  - **[Anpassen](https://github.com/TheAmadeus25/CounterStrike-GlobalOffensive-LiveStat-for-OBS-Studio/wiki/Anpassen)**
 - **Fehlerbehebung**
