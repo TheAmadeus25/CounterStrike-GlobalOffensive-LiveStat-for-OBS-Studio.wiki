@@ -11,7 +11,7 @@ Now, copy your file `gamestate_integration_obs.cfg` into this folder and open it
 
 ***
 # IP Address
-We need to set the URI of this Computer which means, setting the Internal IP-Address and Port. Just open a new console and type: `ipconfig`. The next step look different for everybody. Look for something which says `IPv4-Address......192.168.XXX.XXX` and copy it into the file. E.g. your address is `192.168.178.2`, inside of the file it should be now `"uri" "http://192.168.178.2:XXXXX"` _(Personal, I had problems writing `localhost` in it, so I don't recommended it. `127.0.0.1` can work, aswell if you didn't change something at `hosts` settings well hidden inside Windows.)_.
+We need to set the URI of this Computer which means, setting the Internal IP-Address and Port. Just open a new console _(cmd)_ and type: `ipconfig`. The next step look different for everybody. Look for something which says `IPv4-Address......192.168.XXX.XXX` and copy it into the file. E.g. your address is `192.168.178.2`, inside of the file it should be now `"uri" "http://192.168.178.2:XXXXX"` _(Personal, I had problems writing `localhost` in it, so I don't recommended it. `127.0.0.1` can work, aswell if you didn't change something at `hosts` settings well hidden inside Windows.)_.
 
 *`localhost` and `127.0.0.1` are the same IP, but I had problems with my script inside Node.js to get proper information.
 
